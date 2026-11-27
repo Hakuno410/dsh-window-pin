@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="The pushpin button highlighted in the session header">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+
+  <!-- window card -->
+  <rect x="40" y="48" width="560" height="204" rx="16" fill="#ffffff" stroke="#dfe3ea" stroke-width="2"/>
+
+  <!-- session header -->
+  <path d="M40 100h560" stroke="#e6e9ef" stroke-width="2"/>
+  <rect x="64" y="66" width="140" height="10" rx="5" fill="#c9d0da"/>
+  <rect x="64" y="82" width="90" height="8" rx="4" fill="#dde2e9"/>
+
+  <!-- other header utilities -->
+  <g fill="#c9d0da">
+    <circle cx="420" cy="78" r="8"/>
+    <circle cx="456" cy="78" r="8"/>
+    <circle cx="492" cy="78" r="8"/>
+  </g>
+
+  <!-- the pin, called out -->
+  <rect x="526" y="63" width="30" height="30" rx="9" fill="#eef1ff" stroke="#c7cffd" stroke-width="1.5"/>
+  <g transform="translate(533 70)" fill="#4d6bfe">
+    <path d="M6.15 1.9h3.7v1.4l-.95 1.05v4.05h2.3v1.5H4.8v-1.5h2.3V4.35L6.15 3.3V1.9Z"/>
+    <path d="M8 9.9v4.2" stroke="#4d6bfe" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <rect x="518" y="55" width="46" height="46" rx="13" fill="none" stroke="#4d6bfe" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.55"/>
+
+  <!-- chat body, to read as a conversation -->
+  <g>
+    <rect x="64" y="124" width="248" height="12" rx="6" fill="#e4e8ee"/>
+    <rect x="64" y="146" width="196" height="12" rx="6" fill="#e4e8ee"/>
+    <rect x="330" y="180" width="246" height="12" rx="6" fill="#eef1f6"/>
+    <rect x="330" y="202" width="180" height="12" rx="6" fill="#eef1f6"/>
+  </g>
+
+  <!-- accent bar so the card reads as the active window -->
+  <path d="M56 48h528a16 16 0 0 1 16 16v2H40v-2a16 16 0 0 1 16-16Z" fill="#4d6bfe" opacity="0.06"/>
+</svg>

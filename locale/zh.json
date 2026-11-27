@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "窗口置顶",
+    "description": "在会话标题栏右侧加一个图钉按钮，点一下让 DSH 窗口固定在所有窗口最上层，再点一次取消。",
+    "detail": "docs/DETAIL.md"
+  }
+}

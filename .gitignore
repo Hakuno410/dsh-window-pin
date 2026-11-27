@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local state
+*.log
+.pnpm-debug.log*
+npm-debug.log*
+yarn-error.log
+dsh-window-pin-*.zip
+
+# Build output (this plugin has none, but keep it clean)
+dist/
+*.tsbuildinfo

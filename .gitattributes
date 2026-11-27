@@ -1,0 +1,12 @@
+# Normalize line endings so the package looks the same on every platform.
+* text=auto
+
+*.js   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.md   text eol=lf
+*.svg  text eol=lf
+*.ps1  text eol=crlf
+
+*.png binary
+*.zip binary

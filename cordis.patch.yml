@@ -1,0 +1,4 @@
+- insert:
+    - id: window-pin
+      name: dsh-window-pin
+      config: {}

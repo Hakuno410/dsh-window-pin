@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Window pin",
+    "description": "Adds a pushpin button to the session header that keeps the Desktop window above every other window.",
+    "detail": "docs/DETAIL.md"
+  }
+}
